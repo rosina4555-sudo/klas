@@ -1,0 +1,4 @@
+Date,Details,Reference,Category,Money in (GHS),Money out (GHS),Balance (GHS)
+2026-01-05,Opening balance,,Capital,500.00,0.00,500.00
+2026-01-05,Sale of notebooks,S01,Sales,60.00,0.00,560.00
+2026-01-06,Delivery to market,D01,Transport,0.00,25.00,535.00

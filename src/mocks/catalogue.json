@@ -1,0 +1,496 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "slug": "bookkeeping-for-small-shops",
+      "title": "Bookkeeping for small shops",
+      "subtitle": "Keep clear records of every sale and cost, so you always know what your business earned.",
+      "category": "Business",
+      "cover_path": "/covers/bookkeeping.jpg",
+      "price_pesewas": 12000,
+      "currency": "GHS",
+      "instructor_name": "Akosua Boateng",
+      "instructor_bio": "Akosua has kept the books for small shops and market traders for more than ten years. She teaches the simple system she uses every day: one cash book, one receipt folder and a short weekly check.",
+      "description": "A short, practical course for shop owners and traders. You will set up one cash book, keep receipts in order, check your records against mobile money and the bank, and close each month with a clear profit figure.",
+      "outcomes": [
+        "Record sales and costs the day they happen",
+        "Keep receipts and invoices in one place",
+        "Match your cash book with mobile money and bank statements",
+        "Know your profit each month without guessing",
+        "Prepare clean records for your tax filing"
+      ],
+      "requirements": [
+        "A notebook, a pen and a way to keep receipts",
+        "No accounting experience needed",
+        "A phone or computer to watch the lessons"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "pricing-for-small-businesses",
+      "title": "Pricing your products and services",
+      "subtitle": "Set prices that cover your costs and leave a fair margin, without guessing.",
+      "category": "Finance",
+      "cover_path": "/covers/pricing.svg",
+      "price_pesewas": 9500,
+      "currency": "GHS",
+      "instructor_name": "Kwame Asante",
+      "instructor_bio": "Kwame works with small makers and service businesses to set clear price lists. He focuses on simple sums you can do on paper or with a phone calculator.",
+      "description": "A practical guide to pricing for makers, traders and service providers. You will work out your true cost per item, include transport and wastage, choose a margin you can explain, and review prices when supplier costs change.",
+      "outcomes": [
+        "Work out the true cost of making or buying one item",
+        "Include transport, packaging and wastage in your price",
+        "Calculate a margin in pesewas and percentages",
+        "Price bundles without losing money on the extras",
+        "Review and explain a price change when costs rise"
+      ],
+      "requirements": [
+        "A calculator or phone",
+        "Your last supplier receipt or price list",
+        "No finance background needed"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "product-photos-with-your-phone",
+      "title": "Product photos with your phone",
+      "subtitle": "Take clear, honest photos of what you sell using daylight and the phone you already have.",
+      "category": "Marketing",
+      "cover_path": "/covers/product-photos.svg",
+      "price_pesewas": 15000,
+      "currency": "GHS",
+      "instructor_name": "Ama Serwaa",
+      "instructor_bio": "Ama photographs everyday goods for small online shops. She teaches setups that use a window, a plain cloth and a steady hand.",
+      "description": "A short course for online sellers who photograph their own products. You will set up near a window, arrange simple backgrounds, tidy brightness and crop without heavy filters, and write captions that answer buyer questions.",
+      "outcomes": [
+        "Use window light instead of harsh direct sun",
+        "Set up a clean background from things at home",
+        "Show size, texture and detail in three angles",
+        "Crop and brighten photos without changing the product colour",
+        "Write captions that answer common buyer questions"
+      ],
+      "requirements": [
+        "A smartphone with a working camera",
+        "A plain cloth or board for a background",
+        "A window or shaded doorway with daylight"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "course_id": 1,
+      "title": "Start with one cash book",
+      "position": 1
+    },
+    {
+      "id": 2,
+      "course_id": 1,
+      "title": "Receipts and costs",
+      "position": 2
+    },
+    {
+      "id": 3,
+      "course_id": 1,
+      "title": "Check your money",
+      "position": 3
+    },
+    {
+      "id": 4,
+      "course_id": 1,
+      "title": "Close the month",
+      "position": 4
+    },
+    {
+      "id": 5,
+      "course_id": 2,
+      "title": "Know your costs",
+      "position": 1
+    },
+    {
+      "id": 6,
+      "course_id": 2,
+      "title": "Setting the price",
+      "position": 2
+    },
+    {
+      "id": 7,
+      "course_id": 3,
+      "title": "Light and background",
+      "position": 1
+    },
+    {
+      "id": 8,
+      "course_id": 3,
+      "title": "Shoot and prepare your photos",
+      "position": 2
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "course_id": 1,
+      "module_id": 1,
+      "title": "Why a cash book is enough",
+      "summary": "What a cash book does, and why one book beats five apps when you are starting out.",
+      "duration_seconds": 312,
+      "video_url": "/media/bookkeeping-lesson-01.webm",
+      "is_preview": true,
+      "position": 1
+    },
+    {
+      "id": 2,
+      "course_id": 1,
+      "module_id": 1,
+      "title": "Set up your cash book",
+      "summary": "Draw the columns you need and label the first page of your book.",
+      "duration_seconds": 268,
+      "video_url": "/media/bookkeeping-lesson-02.webm",
+      "is_preview": false,
+      "position": 2
+    },
+    {
+      "id": 3,
+      "course_id": 1,
+      "module_id": 1,
+      "title": "Record a sale the same day",
+      "summary": "Write down a sale at the counter, before the day gets busy.",
+      "duration_seconds": 295,
+      "video_url": "/media/bookkeeping-lesson-03.webm",
+      "is_preview": false,
+      "position": 3
+    },
+    {
+      "id": 4,
+      "course_id": 1,
+      "module_id": 2,
+      "title": "Keep receipts so you can find them",
+      "summary": "A simple folder and number system that takes a second per receipt.",
+      "duration_seconds": 241,
+      "video_url": "/media/bookkeeping-lesson-04.webm",
+      "is_preview": false,
+      "position": 4
+    },
+    {
+      "id": 5,
+      "course_id": 1,
+      "module_id": 2,
+      "title": "Record a cost and a supplier payment",
+      "summary": "Enter a cost once, and keep your supplier bills easy to check.",
+      "duration_seconds": 287,
+      "video_url": "/media/bookkeeping-lesson-05.webm",
+      "is_preview": false,
+      "position": 5
+    },
+    {
+      "id": 6,
+      "course_id": 1,
+      "module_id": 2,
+      "title": "Separate business money from personal money",
+      "summary": "Set up a clean split so your books show the true profit.",
+      "duration_seconds": 233,
+      "video_url": "/media/bookkeeping-lesson-06.webm",
+      "is_preview": false,
+      "position": 6
+    },
+    {
+      "id": 7,
+      "course_id": 1,
+      "module_id": 3,
+      "title": "Match your cash book with mobile money",
+      "summary": "Compare your records with your mobile money statement line by line.",
+      "duration_seconds": 326,
+      "video_url": "/media/bookkeeping-lesson-07.webm",
+      "is_preview": false,
+      "position": 7
+    },
+    {
+      "id": 8,
+      "course_id": 1,
+      "module_id": 3,
+      "title": "Match your cash book with your bank statement",
+      "summary": "Tick off what matches and list what does not.",
+      "duration_seconds": 304,
+      "video_url": "/media/bookkeeping-lesson-08.webm",
+      "is_preview": false,
+      "position": 8
+    },
+    {
+      "id": 9,
+      "course_id": 1,
+      "module_id": 3,
+      "title": "Find and fix a mistake",
+      "summary": "A short method for tracing a wrong figure without starting again.",
+      "duration_seconds": 274,
+      "video_url": "/media/bookkeeping-lesson-09.webm",
+      "is_preview": false,
+      "position": 9
+    },
+    {
+      "id": 10,
+      "course_id": 1,
+      "module_id": 4,
+      "title": "Work out your profit",
+      "summary": "Add up sales, take away costs and read the result.",
+      "duration_seconds": 298,
+      "video_url": "/media/bookkeeping-lesson-10.webm",
+      "is_preview": false,
+      "position": 10
+    },
+    {
+      "id": 11,
+      "course_id": 1,
+      "module_id": 4,
+      "title": "Read your monthly summary",
+      "summary": "Three numbers to check every month before you spend.",
+      "duration_seconds": 256,
+      "video_url": "/media/bookkeeping-lesson-11.webm",
+      "is_preview": false,
+      "position": 11
+    },
+    {
+      "id": 12,
+      "course_id": 1,
+      "module_id": 4,
+      "title": "Prepare records for tax filing",
+      "summary": "Put your records in order so filing day is calm.",
+      "duration_seconds": 318,
+      "video_url": "/media/bookkeeping-lesson-12.webm",
+      "is_preview": false,
+      "position": 12
+    },
+    {
+      "id": 13,
+      "course_id": 2,
+      "module_id": 5,
+      "title": "What one item really costs you",
+      "summary": "Start with the purchase or making cost and add the costs people forget.",
+      "duration_seconds": 285,
+      "video_url": "/media/pricing-lesson-01.webm",
+      "is_preview": true,
+      "position": 1
+    },
+    {
+      "id": 14,
+      "course_id": 2,
+      "module_id": 5,
+      "title": "Adding transport and packaging",
+      "summary": "Share delivery and wrapper costs fairly across what you sell.",
+      "duration_seconds": 270,
+      "video_url": "/media/pricing-lesson-02.webm",
+      "is_preview": false,
+      "position": 2
+    },
+    {
+      "id": 15,
+      "course_id": 2,
+      "module_id": 5,
+      "title": "Allowing for wastage and damaged stock",
+      "summary": "What to do when some items break, spill or go unsold.",
+      "duration_seconds": 240,
+      "video_url": "/media/pricing-lesson-03.webm",
+      "is_preview": false,
+      "position": 3
+    },
+    {
+      "id": 16,
+      "course_id": 2,
+      "module_id": 6,
+      "title": "Cost plus a margin",
+      "summary": "Add your margin in cedis first, then see what percentage it is.",
+      "duration_seconds": 305,
+      "video_url": "/media/pricing-lesson-04.webm",
+      "is_preview": false,
+      "position": 4
+    },
+    {
+      "id": 17,
+      "course_id": 2,
+      "module_id": 6,
+      "title": "Pricing bundles and sets",
+      "summary": "Put items together without giving away your profit.",
+      "duration_seconds": 290,
+      "video_url": "/media/pricing-lesson-05.webm",
+      "is_preview": false,
+      "position": 5
+    },
+    {
+      "id": 18,
+      "course_id": 2,
+      "module_id": 6,
+      "title": "When to change a price",
+      "summary": "Spot when a supplier increase means your price must move.",
+      "duration_seconds": 265,
+      "video_url": "/media/pricing-lesson-06.webm",
+      "is_preview": false,
+      "position": 6
+    },
+    {
+      "id": 19,
+      "course_id": 3,
+      "module_id": 7,
+      "title": "Use window light, not harsh sun",
+      "summary": "Where to stand and turn your product for soft, even light.",
+      "duration_seconds": 260,
+      "video_url": "/media/photos-lesson-01.webm",
+      "is_preview": true,
+      "position": 1
+    },
+    {
+      "id": 20,
+      "course_id": 3,
+      "module_id": 7,
+      "title": "Simple backgrounds that do not distract",
+      "summary": "Choose one colour and clear away everything else.",
+      "duration_seconds": 235,
+      "video_url": "/media/photos-lesson-02.webm",
+      "is_preview": false,
+      "position": 2
+    },
+    {
+      "id": 21,
+      "course_id": 3,
+      "module_id": 8,
+      "title": "Three angles buyers want to see",
+      "summary": "Front, side and detail shots that show what you are selling.",
+      "duration_seconds": 280,
+      "video_url": "/media/photos-lesson-03.webm",
+      "is_preview": false,
+      "position": 3
+    },
+    {
+      "id": 22,
+      "course_id": 3,
+      "module_id": 8,
+      "title": "Clean up brightness and crop",
+      "summary": "Straighten and brighten while keeping colours honest.",
+      "duration_seconds": 250,
+      "video_url": "/media/photos-lesson-04.webm",
+      "is_preview": false,
+      "position": 4
+    },
+    {
+      "id": 23,
+      "course_id": 3,
+      "module_id": 8,
+      "title": "Write a caption that answers questions",
+      "summary": "Cover size, material, price and delivery in plain words.",
+      "duration_seconds": 245,
+      "video_url": "/media/photos-lesson-05.webm",
+      "is_preview": false,
+      "position": 5
+    }
+  ],
+  "files": [
+    {
+      "id": 1,
+      "course_id": 1,
+      "lesson_id": 1,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "bookkeeping-captions-01.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 2,
+      "course_id": 1,
+      "lesson_id": 2,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "bookkeeping-captions-02.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 3,
+      "course_id": 1,
+      "lesson_id": 2,
+      "kind": "download",
+      "title": "Cash book template (CSV)",
+      "file_name": "cash-book-template.csv",
+      "srclang": "en",
+      "position": 2
+    },
+    {
+      "id": 4,
+      "course_id": 1,
+      "lesson_id": 4,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "bookkeeping-captions-04.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 5,
+      "course_id": 1,
+      "lesson_id": 4,
+      "kind": "download",
+      "title": "Receipt log template (CSV)",
+      "file_name": "receipt-log-template.csv",
+      "srclang": "en",
+      "position": 2
+    },
+    {
+      "id": 6,
+      "course_id": 1,
+      "lesson_id": 8,
+      "kind": "download",
+      "title": "Mobile money matching sheet (CSV)",
+      "file_name": "mobile-money-check-template.csv",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 7,
+      "course_id": 2,
+      "lesson_id": 13,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "pricing-captions-01.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 8,
+      "course_id": 2,
+      "lesson_id": 14,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "pricing-captions-01.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 9,
+      "course_id": 2,
+      "lesson_id": 14,
+      "kind": "download",
+      "title": "Item costing sheet (CSV)",
+      "file_name": "item-costing-sheet.csv",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 10,
+      "course_id": 3,
+      "lesson_id": 19,
+      "kind": "captions",
+      "title": "English",
+      "file_name": "photos-captions-01.vtt",
+      "srclang": "en",
+      "position": 1
+    },
+    {
+      "id": 11,
+      "course_id": 3,
+      "lesson_id": 20,
+      "kind": "download",
+      "title": "Photo shoot checklist (text)",
+      "file_name": "photo-shoot-checklist.txt",
+      "srclang": "en",
+      "position": 1
+    }
+  ]
+}

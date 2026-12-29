@@ -1,0 +1,5 @@
+Cost item,Amount for batch (GHS),Units in batch,Cost per unit (GHS)
+Materials,400.00,20,20.00
+Packaging,40.00,20,2.00
+Transport,60.00,20,3.00
+Total cost,500.00,20,25.00

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+server/storage/mysql/
+server/storage/*.sock
+server/storage/*.pid
+server/storage/*.log
+server/storage/media/*
+!server/storage/media/.gitkeep
+.reticle/
